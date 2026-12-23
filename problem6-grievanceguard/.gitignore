@@ -1,0 +1,11 @@
+data_synthetic/
+data/
+*.csv
+artifacts/
+*.joblib
+*.db
+.env
+reports/results.json
+reports/screens/
+__pycache__/
+.pytest_cache/
