@@ -1,0 +1,14 @@
+{
+  "_comment": "Hours. Supply items follow the OERC-approved Complaint Handling Procedure (orierc.org/oercold/Complaint_Handling_Procedure.pdf). VOLTAGE, METER and BILLING are PLACEHOLDER ASSUMPTIONS. Check current OERC regulations before any real use.",
+  "targets_hours": {
+    "FUSE_OFF": {"urban": 6, "rural": 24},
+    "LINE_BREAKDOWN": {"urban": 12, "rural": 24},
+    "DT_FAILURE": {"urban": 24, "rural": 48},
+    "VOLTAGE": {"urban": 96, "rural": 96},
+    "METER": {"urban": 168, "rural": 168},
+    "BILLING": {"urban": 168, "rural": 168}
+  },
+  "default_hours": 168,
+  "safety_keywords": ["spark", "shock", "live wire", "snapped", "fire", "electrocut"],
+  "recurrence_window_days": 14
+}

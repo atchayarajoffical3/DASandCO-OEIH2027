@@ -1,0 +1,10 @@
+{
+  "_comment": "Map canonical names (left) to the column names in your CSV (right). Optional fields may be null.",
+  "columns": {
+    "complaint_id": "complaint_id", "created_at": "created_at", "closed_at": "closed_at",
+    "category": "category", "area": "area",
+    "unit": "feeder", "urban_rural": "urban_rural", "consumer_ref": "consumer_ref",
+    "text": "text", "office": "office"
+  },
+  "required": ["complaint_id", "created_at", "closed_at", "category", "area"]
+}
